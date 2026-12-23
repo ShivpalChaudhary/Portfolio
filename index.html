@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="Portfolio and CV of Shivpal Chaudhary — law student, legal researcher and educator.">
+
+    <title>Shivpal Chaudhary | Law, Research & Education</title>
+
+    <style>
+        :root {
+            --navy: #101d35;
+            --navy2: #182b4b;
+            --gold: #d8ad62;
+            --cream: #f7f5f0;
+            --ink: #202938;
+            --muted: #667085;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            font-family: Inter, system-ui, -apple-system, Segoe UI, Arial, sans-serif;
+            color: var(--ink);
+            background: var(--cream);
+            line-height: 1.65;
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        .wrap {
+            width: min(1120px, 92%);
+            margin: auto;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background: #101d35f2;
+            color: white;
+            z-index: 5;
+            backdrop-filter: blur(12px);
+            border-bottom: 1px solid #ffffff20;
+        }
+
+        nav {
+            height: 72px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+        }
+
+        .brand {
+            font-weight: 800;
+            letter-spacing: .3px;
+        }
+
+        .brand span {
+            color: var(--gold);
+        }
+
+        .links {
+            display: flex;
+            gap: 24px;
+            font-size: 14px;
+        }
+
+        .links a:hover {
+            color: var(--gold);
+        }
+
+        .menu {
+            display: none;
+            background: none;
+            color: white;
+            border: 1px solid #ffffff55;
+            padding: 7px 11px;
+            border-radius: 8px;
+        }
+
+        .hero {
+            background: radial-gradient(circle at 80% 15%, #29436b 0, transparent 35%),
+                linear-gradient(125deg, var(--navy), #0b1425);
+            color: white;
+            padding: 105px 0 95px;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1.5fr .8fr;
+            align-items: center;
+            gap: 60px;
+        }
+
+        .eyebrow {
+            color: var(--gold);
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            font-size: 12px;
+        }
+
+        h1 {
+            font-size: clamp(42px, 6vw, 70px);
+            line-height: 1.08;
+            margin: 16px 0 18px;
+            letter-spacing: -2px;
+        }
+
+        .hero p {
+            color: #d5dbe6;
+            max-width: 650px;
+            font-size: 18px;
+        }
+
+        .actions {
+            display: flex;
+            gap: 13px;
+            flex-wrap: wrap;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 21px;
+            border-radius: 8px;
+            font-weight: 700;
+            font-size: 14px;
+            border: 1px solid var(--gold);
+        }
+
+        .primary {
+            background: var(--gold);
+            color: #142039;
+        }
+
+        .outline {
+            color: white;
+        }
+
+        .portrait {
+            width: 250px;
+            height: 250px;
+            border: 1px solid #d8ad6280;
+            border-radius: 50%;
+            margin: auto;
+            display: grid;
+            place-items: center;
+            background: linear-gradient(145deg, #233958, #111c31);
+            color: var(--gold);
+            font-size: 68px;
+            font-weight: 800;
+            box-shadow: 0 25px 70px #0005;
+        }
+
+        section {
+            padding: 82px 0;
+        }
+
+        .section-head {
+            margin-bottom: 35px;
+        }
+
+        .section-head small {
+            color: #a17a38;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .section-head h2 {
+            font-size: 36px;
+            color: var(--navy);
+            margin: 5px 0;
+        }
+
+        .section-head p {
+            color: var(--muted);
+            max-width: 680px;
+            margin: 0;
+        }
+
+        .about-grid,
+        .two {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 28px;
+        }
+
+        .panel,
+        .card {
+            background: white;
+            border: 1px solid #e9e5dc;
+            border-radius: 14px;
+            padding: 26px;
+            box-shadow: 0 10px 30px #15233a08;
+        }
+
+        .panel h3,
+        .card h3 {
+            margin: 0 0 10px;
+            color: var(--navy);
+        }
+
+        .tag {
+            display: inline-block;
+            background: #f5efdf;
+            color: #76551d;
+            padding: 5px 10px;
+            border-radius: 30px;
+            font-size: 12px;
+            margin: 4px 5px 4px 0;
+            font-weight: 700;
+        }
+
+        .dark {
+            background: #101d35;
+            color: white;
+        }
+
+        .dark .section-head h2 {
+            color: white;
+        }
+
+        .dark .section-head p {
+            color: #c2cada;
+        }
+
+        .dark .card {
+            background: #182b4b;
+            border-color: #31415d;
+            color: #e8edf5;
+        }
+
+        .dark .card h3 {
+            color: white;
+        }
+
+        .dark .card p {
+            color: #c2cada;
+        }
+
+        .timeline {
+            border-left: 2px solid #d8ad62;
+            padding-left: 22px;
+        }
+
+        .item {
+            position: relative;
+            margin: 0 0 24px;
+        }
+
+        .item:before {
+            content: "";
+            position: absolute;
+            left: -29px;
+            top: 8px;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--gold);
+            border: 3px solid var(--cream);
+        }
+
+        .item h3 {
+            margin: 0;
+            color: var(--navy);
+        }
+
+        .item small {
+            color: #987337;
+            font-weight: 700;
+        }
+
+        .item p {
+            margin: 5px 0;
+            color: var(--muted);
+        }
+
+        .pub {
+            border-left: 4px solid var(--gold);
+        }
+
+        .pub a {
+            color: #8b6424;
+            font-weight: 700;
+            text-decoration: underline;
+        }
+
+        .contact {
+            background: #f0ece3;
+        }
+
+        .contact-box {
+            background: var(--navy);
+            color: white;
+            border-radius: 16px;
+            padding: 35px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 25px;
+        }
+
+        .contact-box h2 {
+            margin: 0 0 5px;
+        }
+
+        .contact-box p {
+            color: #d1d8e4;
+            margin: 0;
+        }
+
+        footer {
+            background: #0b1425;
+            color: #aeb8c8;
+            padding: 25px 0;
+            font-size: 13px;
+        }
+
+        .foot {
+            display: flex;
+            justify-content: space-between;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        @media(max-width:760px) {
+            .hero {
+                padding: 70px 0;
+            }
+
+            .hero-grid,
+            .about-grid,
+            .two {
+                grid-template-columns: 1fr;
+            }
+
+            .portrait {
+                width: 170px;
+                height: 170px;
+                font-size: 48px;
+                grid-row: 1;
+            }
+
+            .links {
+                display: none;
+                position: absolute;
+                top: 72px;
+                left: 0;
+                right: 0;
+                background: var(--navy);
+                padding: 20px;
+                flex-direction: column;
+            }
+
+            .links.show {
+                display: flex;
+            }
+
+            .menu {
+                display: block;
+            }
+
+            section {
+                padding: 60px 0;
+            }
+
+            .contact-box {
+                display: block;
+            }
+
+            .contact-box .btn {
+                margin-top: 20px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white !important;
+                color: #111 !important;
+            }
+
+            header,
+            .hero,
+            #about,
+            #education,
+            #work,
+            #publication,
+            #contact,
+            footer,
+            #cv .section-head,
+            #cv .actions,
+            #cv > .wrap > .panel > p:last-child {
+                display: none !important;
+            }
+
+            #cv {
+                display: block !important;
+                padding: 0 !important;
+                background: white !important;
+            }
+
+            #cv > .wrap {
+                width: 100% !important;
+            }
+
+            #digital-cv-content {
+                display: block !important;
+                border: 0 !important;
+                box-shadow: none !important;
+                padding: 8mm !important;
+            }
+
+            #digital-cv-content h3 {
+                color: #101d35 !important;
+            }
+
+            #digital-cv-content p {
+                color: #202938 !important;
+            }
+
+            a {
+                color: #202938 !important;
+                text-decoration: none !important;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="wrap">
+            <nav>
+                <a class="brand" href="#home">SHIVPAL CHAUDHARY</a>
+
+                <div class="links" id="links">
+                    <a href="#about">About</a>
+                    <a href="#education">Education</a>
+                    <a href="#work">Work & Interests</a>
+                    <a href="#publication">Publication</a>
+                    <a href="#cv">CV</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <button class="menu"
+                    onclick="document.getElementById('links').classList.toggle('show')">
+                    Menu
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="wrap hero-grid">
+
+                <div>
+                    <div class="eyebrow">Law • Research • Education</div>
+
+                    <h1>
+                        Shivpal<br>
+                        Chaudhary
+                    </h1>
+
+                    <p>
+                        Law student, emerging legal researcher and educator
+                        with an interest in Criminal Law,
+                        Cyber Law and digital forensics.
+                    </p>
+
+                    <div class="actions">
+                        <a class="btn primary" href="#cv">Explore My CV</a>
+                        <a class="btn outline" href="#contact">Get in Touch</a>
+                    </div>
+                </div>
+
+                <img class="portrait" aria-label="Initials SC" src="Shiv.jpg" alt="">
+                    
+
+            </div>
+        </section>
+
+        <section id="about">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <small>Introduction</small>
+                    <h2>About Me</h2>
+                    <p>
+                        A developing legal professional focused on learning,
+                        research and public legal awareness.
+                    </p>
+                </div>
+
+                <div class="about-grid">
+
+                    <div class="panel">
+                        <h3>Profile</h3>
+
+                        <p>
+                            I am pursuing a Bachelor of Arts and Bachelor of Laws
+                            (BALLB) at Lumbini Buddhist University, Nepal.
+                            My academic interests include criminal justice,
+                            constitutional and administrative law, international
+                            human rights, and the relationship between law
+                            and technology.
+                        </p>
+
+                        <p>
+                            I also create educational content and work to make
+                            legal and academic concepts accessible to learners.
+                        </p>
+                    </div>
+
+                    <div class="panel">
+                        <h3>Areas of Interest</h3>
+
+                        <span class="tag">Criminal Law</span>
+                        <span class="tag">Human Rights</span>
+                        <span class="tag">Cyber Law</span>
+                        <span class="tag">Digital Forensics</span>
+                        <span class="tag">Legal Research</span>
+                        <span class="tag">Public Legal Education</span>
+                        <span class="tag">Constitutional Law</span>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="education" style="background:#fff">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <small>Academic Background</small>
+                    <h2>Education</h2>
+                </div>
+
+                <div class="timeline">
+
+                    <div class="item">
+                        <h3>Bachelor of Arts and Bachelor of Laws (BALLB)</h3>
+
+                        <small>
+                            Lumbini Buddhist University, Nepal • Ongoing
+                        </small>
+
+                        <p>
+                            Currently pursuing the programme; 5th-semester
+                            study context. Relevant areas include Criminal Law,
+                            Administrative Law, Environmental Law, Public
+                            International Law, Law Making Process and
+                            International Human Rights Law.
+                        </p>
+                    </div>
+                    <div class="item">
+                        <h3>SLCE (class 12)</h3>
+
+                        <small>
+                            Kalika Manavgyan Secondary School, Butwal, Nepal
+                        </small>
+                        <p>
+                            With Physics, Chemistry, Mathematics and Computer Science.
+                        </p>
+                    </div>
+                      <div class="item">
+                        <h3>SEE</h3>
+
+                        <small>
+                            Shree Siddharth Vidya Mandir Secondary School, Taulihawa, Kapilvastu, Nepal
+                        </small>
+                        <p>
+                           General Subjects with Optional Mathematics and Account as a optional Subjects.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="dark" id="work">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <small>Professional Development</small>
+                    <h2>Work & Interests</h2>
+                    <p>
+                        Academic, educational and public-facing activities.
+                    </p>
+                </div>
+
+                <div class="two">
+
+                    <div class="card">
+                        <h3>Legal Awareness & Research</h3>
+
+                        <p>
+                            Interested in legal research, human rights awareness,
+                            criminal justice and accessible public legal
+                            information. Associated with the Kapilvastu Janta
+                            Law Firm.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Teaching & Educational Content</h3>
+
+                        <p>
+                            Developing learning materials and video lessons
+                            for school-level learners through the Mission 4 GPA
+                            educational initiative, focused on Mathematics and
+                            Science for SEE preparation.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Cybersecurity & Digital Forensics</h3>
+
+                        <p>
+                            Building knowledge at the intersection of law,
+                            cybersecurity and digital evidence, with a
+                            particular interest in cyber investigations.
+                        </p>
+                    </div>
+
+                    <div class="card">
+                        <h3>Skills in Development</h3>
+
+                        <p>
+                            Legal writing, academic research, Web Development, presentation
+                            design, educational content development and
+                            foundational programming for technology-related
+                            legal work. 
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="publication">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <small>Writing & Research</small>
+                    <h2>Publication</h2>
+
+                    <p>
+                        Published writing and academic contributions.
+                    </p>
+                </div>
+
+                <div class="panel pub">
+
+                    <h3>“बौद्ध कानूनमा मानव अधिकार”</h3>
+
+                    <p>
+                        Published in <em>Lumbini Patrika</em>
+                        on 31 August 2025.
+                    </p>
+
+                    <a href="https://lumbinipatrika.com/content/5879"
+                        target="_blank" rel="noopener">
+                        Read published article ↗
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <section id="cv" style="background:#fff">
+            <div class="wrap">
+
+                <div class="section-head">
+                    <small>Curriculum Vitae</small>
+                    <h2>My CV</h2>
+
+                    <p>
+                        A concise overview of my academic background,
+                        interests and published work.
+                    </p>
+                </div>
+
+                <div class="panel" id="digital-cv-content">
+
+                    <div class="two">
+
+                        <div>
+                            <h3>Shivpal Chaudhary</h3>
+
+                            <p>
+                                <b>Professional Profile:</b>
+                                Law student | Emerging legal researcher | Educator
+                            </p>
+
+                            <p>
+                                <b>Institution:</b>
+                                Lumbini Buddhist University, Nepal
+                            </p>
+
+                            <p>
+                                <b>Programme:</b>
+                                Bachelor of Arts and Bachelor of Laws
+                                (BALLB) — Ongoing
+                            </p>
+
+                            <p>
+                                <b>Current Academic Stage:</b>
+                                5th-semester study context
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Career Objective</h3>
+
+                            <p>
+                                To develop a career in the legal field through
+                                rigorous legal study, research, public legal
+                                awareness and continued learning in criminal
+                                justice and technology-related law.
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <hr style="border:0;border-top:1px solid #e9e5dc;margin:22px 0">
+
+                    <div class="two">
+
+                        <div>
+                            <h3>Education</h3>
+
+                            <p>
+                                <b>Bachelor of Arts and Bachelor of Laws (BALLB)</b>
+                                <br>
+                                Lumbini Buddhist University, Nepal
+                                <br>
+                                Ongoing
+                            </p>
+                            <p>
+                                <b>SLCE(Class 12)</b>
+                                <br>
+                                Kalika Manavgyan Secondary School, Butwal, Nepal
+                                <br>
+                                2024
+                            </p>
+                             <p>
+                                <b>SEE(Class 10)</b>
+                                <br>
+                                Siddharth Vidya Mandir Secondary School, Kapilvastu, Nepal
+                                <br>
+                                2022
+                            </p>
+
+                            <h3>Research & Academic Interests</h3>
+
+                            <p>
+                                Criminal Law; International Human Rights Law;
+                                Cyber Law; Cybersecurity and Digital Forensics;
+                                Constitutional and Administrative Law;
+                                Legal Research; Public Legal Education.
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Publication</h3>
+
+                            <p>
+                                <b>“Baudh Kanun Ma Manav Adhikaar”</b>
+                                <br>
+                                <i>Lumbini Patrika</i> — 31 August 2025.
+                                <br>
+
+                                <a href="https://lumbinipatrika.com/content/5879"
+                                    target="_blank" rel="noopener">
+                                    Read published article ↗
+                                </a>
+                            </p>
+
+                            <h3>Educational & Public Engagement</h3>
+
+                            <p>
+                                <b>Mission 4 GPA:</b>
+                                Developing educational content and learning
+                                materials for SEE-level Mathematics and
+                                Science students in Nepal.
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                    <hr style="border:0;border-top:1px solid #e9e5dc;margin:22px 0">
+
+                    <div class="two">
+
+                        <div>
+                            <h3>Skills & Competencies</h3>
+
+                            <p>
+                                Legal writing and research; academic presentation
+                                and lecture-material preparation; educational
+                                content development; presentation design;
+                                foundational programming and digital
+                                investigation concepts (in learning).
+                            </p>
+                        </div>
+
+                        <div>
+                            <h3>Professional Interests</h3>
+
+                            <p>
+                                Legal practice and public service; criminal
+                                investigation; cybercrime and digital evidence;
+                                human rights advocacy; teaching and legal literacy.
+                            </p>
+
+                            <h3>Contact Details</h3>
+
+                            <p>
+                                <Email:a>advocatesivachaudhary191@gmail.com</Email:a>
+                                <br>
+                                Phone: 9762744979
+                                <br>
+                                Location: Nepal
+                                <br>
+                                Facebook profile: <a href="https://facebook.com/shivpalchaudhary02/">Shivpal Chaudhary Kurmi</a>
+                            </p>
+                        </div>
+
+                    </div>
+
+                    <div class="actions">
+                        <button class="btn primary"
+                            style="cursor:pointer"
+                            onclick="window.print()">
+                            Print / Save Digital CV as PDF
+                        </button>
+                    </div>
+
+                    <p style="font-size:13px;color:#77808e;margin-top:18px">
+                        This is your digital CV, built directly into the website.
+                        Use “Print / Save Digital CV as PDF” to save the CV
+                        section from your browser; no separate CV document
+                        is required.
+                    </p>
+
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="wrap">
+
+                <div class="contact-box">
+
+                    <div>
+                        <h2>Let’s Connect</h2>
+
+                        <p>
+                            For academic collaboration, legal research,
+                            teaching and professional opportunities.
+                        </p>
+
+                        <p style="margin-top:12px;font-size:13px">
+                                <Email:a>advocatesivachaudhary191@gmail.com</Email:a>
+                                <br>
+                                Phone: 9762744979
+                                <br>
+                                Location: Nepal
+                                <br>
+                                Facebook profile: <a href="https://facebook.com/shivpalchaudhary02/">Shivpal Chaudhary Kurmi</a>
+                        </p>
+                    </div>
+
+                    <a class="btn primary" href="mailto:">
+                        Contact Me
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="wrap foot">
+
+            <span>
+                © <span id="year"></span> Shivpal Chaudhary.
+                All rights reserved.
+            </span>
+
+            <span>
+                Personal Portfolio & Curriculum Vitae
+            </span>
+
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year').textContent =
+            new Date().getFullYear();
+
+        document.querySelectorAll('.links a').forEach(a =>
+            a.addEventListener('click', () =>
+                document.getElementById('links').classList.remove('show')
+            )
+        );
+    </script>
+
+</body>
+</html>
